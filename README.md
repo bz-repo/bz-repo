@@ -1,11 +1,11 @@
 
 # Hi, I'm Bernhard 👋
 
-### Production Management Student | Industrial Engineering | Industrial AI
+### Combining Production Management, Engineering & IT
 
-I'm a Production Management student at **Westsächsische Hochschule Zwickau (University of Applied Sciences Zwickau)**, interested in bridging the gap between industrial production systems and modern IT technologies.
+I'm a Production Management student at **Westsächsische Hochschule Zwickau (University of Applied Sciences Zwickau)**.
 
-My focus is on developing practical software solutions for industrial applications.
+I'm particularly interested in industrial digitalization, automation and developing software solutions that connect production processes with modern IT technologies.
 
 ---
 
@@ -19,7 +19,15 @@ My focus is on developing practical software solutions for industrial applicatio
 
 ### 💻 Tech Stack
 
-Python · FastAPI · PostgreSQL · Docker · Linux · Redis · JavaScript · CODESYS
+**Backend:** Python · FastAPI · Jinja2
+
+**Databases & Messaging:** PostgreSQL · Redis
+
+**Infrastructure:** Docker · Linux · Nginx · Git
+
+**Frontend:** HTML · CSS · JavaScript
+
+**Industrial:** OPC UA · CODESYS
 
 ---
 
@@ -31,6 +39,6 @@ An open-source, on-premises predictive maintenance tool built from scratch.
 
 The project focuses on real-time machine data monitoring, industrial communication via OPC UA, and Docker-based deployment on private infrastructure.
 
-**Technologies:** Python, FastAPI, PostgreSQL, Redis, WebSockets, OPC UA, CODESYS, Docker and Nginx.
+**Technologies:** Python, FastAPI, Jinja2, PostgreSQL, Redis, WebSockets, OPC UA, CODESYS, Docker and Nginx.
 
 ---
