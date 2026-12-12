@@ -37,7 +37,7 @@ I'm particularly interested in industrial digitalization, automation and develop
 
 An open-source, on-premises predictive maintenance tool built from scratch.
 
-The project focuses on real-time machine data monitoring, industrial communication via OPC UA, and Docker-based deployment on private infrastructure.
+The project focuses on real-time machine data monitoring, industrial communication via OPC UA and Docker-based deployment on private infrastructure.
 
 **Technologies:** Python, FastAPI, Jinja2, PostgreSQL, Redis, WebSockets, OPC UA, CODESYS, Docker and Nginx.
 
