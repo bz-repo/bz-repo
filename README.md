@@ -1,6 +1,6 @@
 # Bernhard Zörnig – Production Management & Industrial IT
 
-Hi, I'm **Bernhard Zörnig**, a Production Management student at **Westsächsische Hochschule Zwickau (University of Applied Sciences Zwickau)** in Zwickau, Germany. I specialize in industrial digitalization, **Industry 4.0**, and building software solutions that connect shopfloor automation with modern backend architectures.
+Hi, I'm **Bernhard Zörnig**, a Production Management student at **Westsächsische Hochschule Zwickau (University of Applied Sciences Zwickau)** in Zwickau, Germany. I specialize in industrial digitalization, **Industry 4.0** and building software solutions that connect shopfloor automation with modern backend architectures.
 
 ## ⚙️ Focus Areas
 
