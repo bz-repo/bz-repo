@@ -21,7 +21,7 @@ Hi, I'm **Bernhard Zörnig**, a Production Management student at **Westsächsisc
 
 **[Digital Factory (`bz-repo/digital-factory`)](https://github.com/bz-repo/digital-factory)** is an open-source, on-premises **predictive maintenance** and machine monitoring platform built from scratch.
 
-The system collects real-time machine telemetry via **OPC UA**, processes live data streams, and runs fully containerized on private infrastructure.
+The system collects real-time machine telemetry via **OPC UA**, processes live data streams and runs fully containerized on private infrastructure.
 
 - **Core Technologies:** Python, FastAPI, Jinja2, PostgreSQL, Redis, WebSockets, OPC UA, CODESYS, Docker, Nginx
 
