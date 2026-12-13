@@ -11,7 +11,7 @@ Hi, I'm **Bernhard Zörnig**, a Production Management student at **Westsächsisc
 
 ## 💻 Tech Stack
 
-- **Backend:** Python · FastAPI · Jinja2 · WebSockets
+- **Backend:** Python · FastAPI · Flask · Jinja2 · WebSockets
 - **Databases & Messaging:** PostgreSQL · SQLite · Redis
 - **Infrastructure & DevOps:** Docker · Linux · Nginx · Git
 - **Frontend:** HTML · CSS · JavaScript
