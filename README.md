@@ -1,44 +1,32 @@
+# Bernhard Zörnig – Production Management & Industrial IT
 
-# Hi, I'm Bernhard 👋
+Hi, I'm **Bernhard Zörnig**, a Production Management student at **Westsächsische Hochschule Zwickau (University of Applied Sciences Zwickau)** in Zwickau, Germany. I specialize in industrial digitalization, **Industry 4.0**, and building software solutions that connect shopfloor automation with modern backend architectures.
 
-### Combining Production Management, Engineering & IT
+## ⚙️ Focus Areas
 
-I'm a Production Management student at **Westsächsische Hochschule Zwickau (University of Applied Sciences Zwickau)**.
+- **Industrial IoT & Communication:** Machine connectivity and data acquisition using **OPC UA** and **CODESYS**
+- **Digital Factory & Predictive Maintenance:** Real-time machine monitoring and production data analysis
+- **Production Planning & Optimization:** Bridging manufacturing workflows with data-driven IT systems
+- **Backend & Infrastructure:** Designing containerized, on-premises web applications
 
-I'm particularly interested in industrial digitalization, automation and developing software solutions that connect production processes with modern IT technologies.
+## 💻 Tech Stack
 
----
+- **Backend:** Python · FastAPI · Jinja2 · WebSockets
+- **Databases & Messaging:** PostgreSQL · SQLite · Redis
+- **Infrastructure & DevOps:** Docker · Linux · Nginx · Git
+- **Frontend:** HTML · CSS · JavaScript
+- **Industrial Automation:** OPC UA · CODESYS
 
-### ⚙️ Technical Interests
+## 🚀 Featured Project: Digital Factory
 
-- Industrial AI & Automation
-- Digital Factory & Industry 4.0
-- Production Planning & Optimization
-- Industrial Communication (OPC UA)
-- Backend Development & Database Systems
+**[Digital Factory (`bz-repo/digital-factory`)](https://github.com/bz-repo/digital-factory)** is an open-source, on-premises **predictive maintenance** and machine monitoring platform built from scratch.
 
-### 💻 Tech Stack
+The system collects real-time machine telemetry via **OPC UA**, processes live data streams, and runs fully containerized on private infrastructure.
 
-**Backend:** Python · FastAPI · Jinja2
+- **Core Technologies:** Python, FastAPI, Jinja2, PostgreSQL, Redis, WebSockets, OPC UA, CODESYS, Docker, Nginx
 
-**Databases & Messaging:** PostgreSQL · Redis
+## 🔗 Connect
 
-**Infrastructure:** Docker · Linux · Nginx · Git
-
-**Frontend:** HTML · CSS · JavaScript
-
-**Industrial:** OPC UA · CODESYS
-
----
-
-### 🚀 Featured Project
-
-**[Digital Factory](https://github.com/bz-repo/digital-factory)**
-
-An open-source, on-premises predictive maintenance tool built from scratch.
-
-The project focuses on real-time machine data monitoring, industrial communication via OPC UA and Docker-based deployment on private infrastructure.
-
-**Technologies:** Python, FastAPI, Jinja2, PostgreSQL, Redis, WebSockets, OPC UA, CODESYS, Docker and Nginx.
-
----
+- **GitHub:** [github.com/bz-repo](https://github.com/bz-repo)
+- **LinkedIn:** [linkedin.com/in/bernhard-zoernig](https://www.linkedin.com/in/bernhard-zoernig)
+- **Institution:** Westsächsische Hochschule Zwickau (Zwickau, Germany)
