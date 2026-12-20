@@ -1,4 +1,4 @@
-# Bernhard Zörnig – Production Management & Industrial IT
+# Bernhard Zörnig – Shopfloor & Industrial IT
 
 Hi, I'm **Bernhard Zörnig**, a Production Management student at the University of Applied Sciences Zwickau. I specialize in industrial digitalization, **Industry 4.0**, and building software solutions that connect shopfloor automation with modern backend architectures.
 
