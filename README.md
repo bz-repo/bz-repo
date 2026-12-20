@@ -30,4 +30,4 @@ The system collects real-time machine telemetry via **OPC UA**, processes live d
 - **Website:** [bernhard-zoernig.de](https://www.bernhard-zoernig.de/)
 - **GitHub:** [github.com/bz-repo](https://github.com/bz-repo)
 - **LinkedIn:** [linkedin.com/in/bernhard-zoernig](https://www.linkedin.com/in/bernhard-zoernig)
-- **Institution:** [University of Applied Sciences Zwickau](https://www.whz.de/) (Germany)
+- **Institution:** [University of Applied Sciences Zwickau](https://www.whz.de/)
